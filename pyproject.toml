@@ -1,0 +1,12 @@
+[project]
+name = "enterprise-hybrid-rag-guardrails"
+version = "0.1.0"
+description = "Enterprise Hybrid RAG pipeline with Brazilian LGPD PII redaction, prompt-injection screening, and Reciprocal Rank Fusion."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
